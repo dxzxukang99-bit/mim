@@ -1,0 +1,12 @@
+numpy<3
+pandas<3
+scipy<2
+statsmodels<1
+linearmodels<8
+scikit-learn<2
+matplotlib<4
+networkx<4
+PyMuPDF<2
+python-docx<2
+openpyxl<4
+python-pptx<2
